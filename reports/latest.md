@@ -1,7 +1,7 @@
 # Weekly Social Radar Research Report
-Period: 2026-11-29 to 2026-12-06 (UTC)
+Period: 2026-12-07 to 2026-12-14 (UTC)
 
-- Daily collection runs: 7/7 (scheduled; may be delayed or skipped)
+- Daily collection runs: 6/7 (scheduled; may be delayed or skipped)
 - Candidate-day signals: 0
 - Independently supported signals: 0
 - Verified 1/3/7-day price outcomes: 0
@@ -9,22 +9,14 @@ Period: 2026-11-29 to 2026-12-06 (UTC)
 - No trading. Scores are not probabilities.
 
 ## Collection limitations
-- 2026-11-29: ["reddit_cryptocurrency: HTTPError: HTTP Error 404: Not Found", "reddit_memecoins: HTTPError: HTTP Error 429: Too Many Requests", "reddit_cryptomoonshots: HTTPError: HTTP Error 429: Too Many Requests"]
-- 2026-11-30: ["reddit_cryptocurrency: HTTPError: HTTP Error 404: Not Found", "reddit_memecoins: HTTPError: HTTP Error 429: Too Many Requests", "reddit_cryptomoonshots: HTTPError: HTTP Error 429: Too Many Requests"]
-- 2026-12-02: ["reddit_cryptocurrency: HTTPError: HTTP Error 404: Not Found", "reddit_memecoins: HTTPError: HTTP Error 429: Too Many Requests", "reddit_cryptomoonshots: HTTPError: HTTP Error 429: Too Many Requests", "decrypt: TimeoutError: The read operation timed out"]
-- 2026-12-03: ["reddit_cryptocurrency: HTTPError: HTTP Error 404: Not Found", "reddit_memecoins: HTTPError: HTTP Error 429: Too Many Requests", "reddit_cryptomoonshots: HTTPError: HTTP Error 429: Too Many Requests", "google_news: HTTPError: HTTP Error 429: Too Many Requests"]
-- 2026-12-04: ["reddit_cryptocurrency: HTTPError: HTTP Error 404: Not Found", "reddit_memecoins: HTTPError: HTTP Error 429: Too Many Requests", "reddit_cryptomoonshots: HTTPError: HTTP Error 429: Too Many Requests"]
-- 2026-12-05: ["reddit_cryptocurrency: HTTPError: HTTP Error 404: Not Found", "reddit_memecoins: HTTPError: HTTP Error 429: Too Many Requests", "reddit_cryptomoonshots: HTTPError: HTTP Error 429: Too Many Requests"]
-- 2026-12-06: ["reddit_cryptocurrency: HTTPError: HTTP Error 404: Not Found", "reddit_memecoins: HTTPError: HTTP Error 429: Too Many Requests", "reddit_cryptomoonshots: HTTPError: HTTP Error 429: Too Many Requests"]
+- 2026-12-07: ["reddit_cryptocurrency: HTTPError: HTTP Error 404: Not Found", "reddit_memecoins: HTTPError: HTTP Error 429: Too Many Requests", "reddit_cryptomoonshots: HTTPError: HTTP Error 429: Too Many Requests"]
+- 2026-12-08: ["reddit_cryptocurrency: HTTPError: HTTP Error 404: Not Found", "reddit_memecoins: HTTPError: HTTP Error 429: Too Many Requests", "reddit_cryptomoonshots: HTTPError: HTTP Error 429: Too Many Requests", "decrypt: TimeoutError: The read operation timed out"]
+- 2026-12-09: ["reddit_cryptocurrency: HTTPError: HTTP Error 404: Not Found", "reddit_memecoins: HTTPError: HTTP Error 429: Too Many Requests", "reddit_cryptomoonshots: HTTPError: HTTP Error 429: Too Many Requests"]
+- 2026-12-11: ["reddit_cryptocurrency: HTTPError: HTTP Error 404: Not Found", "reddit_memecoins: HTTPError: HTTP Error 429: Too Many Requests", "reddit_cryptomoonshots: HTTPError: HTTP Error 429: Too Many Requests"]
+- 2026-12-12: ["reddit_cryptocurrency: HTTPError: HTTP Error 404: Not Found", "reddit_memecoins: HTTPError: HTTP Error 429: Too Many Requests", "reddit_cryptomoonshots: HTTPError: HTTP Error 429: Too Many Requests"]
+- 2026-12-13: ["reddit_cryptocurrency: HTTPError: HTTP Error 404: Not Found", "reddit_memecoins: HTTPError: HTTP Error 429: Too Many Requests", "reddit_cryptomoonshots: HTTPError: HTTP Error 429: Too Many Requests"]
 
 ## Source health and coverage
-- coindesk: ok, 25 items
-- cointelegraph: ok, 30 items
-- decrypt: ok, 37 items
-- google_news: ok, 100 items
-- reddit_cryptocurrency: error, 0 items (HTTPError: HTTP Error 404: Not Found)
-- reddit_cryptomoonshots: error, 0 items (HTTPError: HTTP Error 429: Too Many Requests)
-- reddit_memecoins: error, 0 items (HTTPError: HTTP Error 429: Too Many Requests)
 
 ## Signals and adversarial checks
 No qualifying signals recorded.
@@ -41,8 +33,8 @@ No qualifying signals recorded.
 
 ## Forward-only price validation
 
-- Latest price feed: 2026-12-06 / ok / coingecko: 100 coin prices; 0 signal assets; 0 DEX contracts
-- Saved price snapshots: 5000
+- Latest price feed: 2026-12-13 / ok / coingecko: 100 coin prices; 0 signal assets; 0 DEX contracts
+- Saved price snapshots: 5600
 - Matched asset predictions: 0
 - Top-100 ticker matches or Ethereum contract-address DEX matches only; no backfilled entries. CoinPaprika is an outage fallback, not an interchangeable historical ID.
 ### 1-day validation
@@ -62,12 +54,13 @@ Scores are not probabilities. BTC is a benchmark, not a matched random-signal co
 
 ## DEX discovery (experimental, not trading signals)
 
-- dexscreener: ok, 12 runs
-- geckoterminal: ok, 12 runs
-- pair_collection: ok, 12 runs
-- Pair snapshots this week: 2089
-- Unique tokens from dexscreener: 519
-- Unique tokens from geckoterminal: 222
+- dexscreener: ok, 10 runs
+- geckoterminal: error, 1 runs
+- geckoterminal: ok, 9 runs
+- pair_collection: ok, 10 runs
+- Pair snapshots this week: 1666
+- Unique tokens from dexscreener: 431
+- Unique tokens from geckoterminal: 297
 - Discovery scores are exploratory, not calibrated probabilities. One 24h volume measurement is not a 4h volume measurement.
 - Candidate and security statuses are NOT investment recommendations; unverified means unverified.
 - No eligible reviewed candidates yet.
@@ -79,18 +72,18 @@ Scores are not probabilities. BTC is a benchmark, not a matched random-signal co
 - Controls are a deterministic 20% sample of eligible watch-only assets, not matched random controls.
 - Missing quotes and delistings are separately counted; ignoring them biases returns upward.
 - 24h volume is a rolling 24h measure, not a four-hour acceleration measure.
-- Frozen predictions: 1952
-- signal cohort: 1137 predictions
-  - 1d: evaluated=912; missing=192; mean=-18.48%; positive=31.0%
-  - 3d: evaluated=764; missing=307; mean=-24.08%; positive=25.9%
-  - 7d: evaluated=613; missing=406; mean=-29.68%; positive=20.2%
-- control cohort: 815 predictions
-  - 1d: evaluated=608; missing=181; mean=-9.96%; positive=30.9%
-  - 3d: evaluated=549; missing=227; mean=-9.83%; positive=25.5%
-  - 7d: evaluated=425; missing=306; mean=-13.12%; positive=21.4%
+- Frozen predictions: 2164
+- signal cohort: 1253 predictions
+  - 1d: evaluated=934; missing=300; mean=-17.95%; positive=32.0%
+  - 3d: evaluated=808; missing=384; mean=-23.52%; positive=26.6%
+  - 7d: evaluated=641; missing=490; mean=-29.64%; positive=20.1%
+- control cohort: 911 predictions
+  - 1d: evaluated=622; missing=277; mean=-10.01%; positive=31.2%
+  - 3d: evaluated=590; missing=272; mean=-8.69%; positive=26.6%
+  - 7d: evaluated=440; missing=374; mean=-13.82%; positive=21.6%
 - Agent B market-only support does not mean contract safety; unverified remains unverified.
-- Agent A candidate / Agent B unconfirmed: 673
-- Agent A watch_only / Agent B unconfirmed: 667
-- Agent A candidate / Agent B supported_market_only: 463
-- Agent A watch_only / Agent B supported_market_only: 148
+- Agent A watch_only / Agent B unconfirmed: 747
+- Agent A candidate / Agent B unconfirmed: 743
+- Agent A candidate / Agent B supported_market_only: 509
+- Agent A watch_only / Agent B supported_market_only: 164
 - Agent A candidate / Agent B rejected: 1
