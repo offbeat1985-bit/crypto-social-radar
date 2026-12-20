@@ -1,7 +1,7 @@
 # Weekly Social Radar Research Report
-Period: 2026-12-07 to 2026-12-14 (UTC)
+Period: 2026-12-13 to 2026-12-20 (UTC)
 
-- Daily collection runs: 6/7 (scheduled; may be delayed or skipped)
+- Daily collection runs: 7/7 (scheduled; may be delayed or skipped)
 - Candidate-day signals: 0
 - Independently supported signals: 0
 - Verified 1/3/7-day price outcomes: 0
@@ -9,14 +9,22 @@ Period: 2026-12-07 to 2026-12-14 (UTC)
 - No trading. Scores are not probabilities.
 
 ## Collection limitations
-- 2026-12-07: ["reddit_cryptocurrency: HTTPError: HTTP Error 404: Not Found", "reddit_memecoins: HTTPError: HTTP Error 429: Too Many Requests", "reddit_cryptomoonshots: HTTPError: HTTP Error 429: Too Many Requests"]
-- 2026-12-08: ["reddit_cryptocurrency: HTTPError: HTTP Error 404: Not Found", "reddit_memecoins: HTTPError: HTTP Error 429: Too Many Requests", "reddit_cryptomoonshots: HTTPError: HTTP Error 429: Too Many Requests", "decrypt: TimeoutError: The read operation timed out"]
-- 2026-12-09: ["reddit_cryptocurrency: HTTPError: HTTP Error 404: Not Found", "reddit_memecoins: HTTPError: HTTP Error 429: Too Many Requests", "reddit_cryptomoonshots: HTTPError: HTTP Error 429: Too Many Requests"]
-- 2026-12-11: ["reddit_cryptocurrency: HTTPError: HTTP Error 404: Not Found", "reddit_memecoins: HTTPError: HTTP Error 429: Too Many Requests", "reddit_cryptomoonshots: HTTPError: HTTP Error 429: Too Many Requests"]
-- 2026-12-12: ["reddit_cryptocurrency: HTTPError: HTTP Error 404: Not Found", "reddit_memecoins: HTTPError: HTTP Error 429: Too Many Requests", "reddit_cryptomoonshots: HTTPError: HTTP Error 429: Too Many Requests"]
 - 2026-12-13: ["reddit_cryptocurrency: HTTPError: HTTP Error 404: Not Found", "reddit_memecoins: HTTPError: HTTP Error 429: Too Many Requests", "reddit_cryptomoonshots: HTTPError: HTTP Error 429: Too Many Requests"]
+- 2026-12-15: ["reddit_cryptocurrency: HTTPError: HTTP Error 404: Not Found", "reddit_memecoins: HTTPError: HTTP Error 429: Too Many Requests", "reddit_cryptomoonshots: HTTPError: HTTP Error 429: Too Many Requests"]
+- 2026-12-16: ["reddit_cryptocurrency: HTTPError: HTTP Error 404: Not Found", "reddit_memecoins: HTTPError: HTTP Error 429: Too Many Requests", "reddit_cryptomoonshots: HTTPError: HTTP Error 429: Too Many Requests"]
+- 2026-12-17: ["reddit_cryptocurrency: HTTPError: HTTP Error 404: Not Found", "reddit_memecoins: HTTPError: HTTP Error 429: Too Many Requests", "reddit_cryptomoonshots: HTTPError: HTTP Error 429: Too Many Requests", "google_news: HTTPError: HTTP Error 429: Too Many Requests"]
+- 2026-12-18: ["reddit_cryptocurrency: HTTPError: HTTP Error 404: Not Found", "reddit_memecoins: HTTPError: HTTP Error 429: Too Many Requests", "reddit_cryptomoonshots: HTTPError: HTTP Error 429: Too Many Requests"]
+- 2026-12-19: ["reddit_cryptocurrency: HTTPError: HTTP Error 404: Not Found", "reddit_memecoins: HTTPError: HTTP Error 429: Too Many Requests", "reddit_cryptomoonshots: HTTPError: HTTP Error 429: Too Many Requests"]
+- 2026-12-20: ["reddit_cryptocurrency: HTTPError: HTTP Error 404: Not Found", "reddit_memecoins: HTTPError: HTTP Error 429: Too Many Requests", "reddit_cryptomoonshots: HTTPError: HTTP Error 429: Too Many Requests"]
 
 ## Source health and coverage
+- coindesk: ok, 15 items
+- cointelegraph: ok, 30 items
+- decrypt: ok, 37 items
+- google_news: ok, 100 items
+- reddit_cryptocurrency: error, 0 items (HTTPError: HTTP Error 404: Not Found)
+- reddit_cryptomoonshots: error, 0 items (HTTPError: HTTP Error 429: Too Many Requests)
+- reddit_memecoins: error, 0 items (HTTPError: HTTP Error 429: Too Many Requests)
 
 ## Signals and adversarial checks
 No qualifying signals recorded.
@@ -33,8 +41,8 @@ No qualifying signals recorded.
 
 ## Forward-only price validation
 
-- Latest price feed: 2026-12-13 / ok / coingecko: 100 coin prices; 0 signal assets; 0 DEX contracts
-- Saved price snapshots: 5600
+- Latest price feed: 2026-12-20 / ok / coingecko: 100 coin prices; 0 signal assets; 0 DEX contracts
+- Saved price snapshots: 6200
 - Matched asset predictions: 0
 - Top-100 ticker matches or Ethereum contract-address DEX matches only; no backfilled entries. CoinPaprika is an outage fallback, not an interchangeable historical ID.
 ### 1-day validation
@@ -54,16 +62,30 @@ Scores are not probabilities. BTC is a benchmark, not a matched random-signal co
 
 ## DEX discovery (experimental, not trading signals)
 
-- dexscreener: ok, 10 runs
+- dexscreener: ok, 17 runs
 - geckoterminal: error, 1 runs
-- geckoterminal: ok, 9 runs
-- pair_collection: ok, 10 runs
-- Pair snapshots this week: 1666
-- Unique tokens from dexscreener: 431
-- Unique tokens from geckoterminal: 297
+- geckoterminal: ok, 16 runs
+- pair_collection: ok, 17 runs
+- Pair snapshots this week: 2920
+- Unique tokens from dexscreener: 650
+- Unique tokens from geckoterminal: 381
 - Discovery scores are exploratory, not calibrated probabilities. One 24h volume measurement is not a 4h volume measurement.
 - Candidate and security statuses are NOT investment recommendations; unverified means unverified.
-- No eligible reviewed candidates yet.
+- 2026-12-20T05:21:58+00:00 solana LAURA: needs_review, score 100.0; security not independently verified
+- 2026-12-20T05:21:58+00:00 solana ZOGE: needs_review, score 100.0; security not independently verified
+- 2026-12-20T05:21:58+00:00 solana Jesus: needs_review, score 100.0; security not independently verified
+- 2026-12-20T05:21:58+00:00 robinhood AGI: needs_review, score 100.0; security not independently verified
+- 2026-12-20T05:21:58+00:00 robinhood CLWCAT: needs_review, score 100.0; security not independently verified
+- 2026-12-20T05:21:58+00:00 bsc 善绵绵: needs_review, score 100.0; security not independently verified
+- 2026-12-20T05:21:58+00:00 bsc 币安不打羊: needs_review, score 100.0; security not independently verified
+- 2026-12-20T05:21:58+00:00 base QUADRA: needs_review, score 100.0; security not independently verified
+- 2026-12-20T05:21:58+00:00 solana CBUCKS: needs_review, score 99.4; security not independently verified
+- 2026-12-20T05:21:58+00:00 solana NYAN: needs_review, score 97.9; security not independently verified
+- 2026-12-20T05:21:58+00:00 ink PIRATES: needs_review, score 87.8; security not independently verified
+- 2026-12-20T05:21:58+00:00 bsc BREW: needs_review, score 73.6; security not independently verified
+- 2026-12-20T05:21:58+00:00 solana MoonBoy: needs_review, score 72.4; security not independently verified
+- 2026-12-19T23:12:22+00:00 solana three: needs_review, score 100.0; security not independently verified
+- 2026-12-19T23:12:22+00:00 solana SNIBBU: needs_review, score 100.0; security not independently verified
 
 ## V4.1 forward-only shadow evaluation (frozen rules)
 
@@ -72,18 +94,18 @@ Scores are not probabilities. BTC is a benchmark, not a matched random-signal co
 - Controls are a deterministic 20% sample of eligible watch-only assets, not matched random controls.
 - Missing quotes and delistings are separately counted; ignoring them biases returns upward.
 - 24h volume is a rolling 24h measure, not a four-hour acceleration measure.
-- Frozen predictions: 2164
-- signal cohort: 1253 predictions
-  - 1d: evaluated=934; missing=300; mean=-17.95%; positive=32.0%
-  - 3d: evaluated=808; missing=384; mean=-23.52%; positive=26.6%
-  - 7d: evaluated=641; missing=490; mean=-29.64%; positive=20.1%
-- control cohort: 911 predictions
-  - 1d: evaluated=622; missing=277; mean=-10.01%; positive=31.2%
-  - 3d: evaluated=590; missing=272; mean=-8.69%; positive=26.6%
-  - 7d: evaluated=440; missing=374; mean=-13.82%; positive=21.6%
+- Frozen predictions: 2418
+- signal cohort: 1382 predictions
+  - 1d: evaluated=965; missing=388; mean=-16.29%; positive=32.4%
+  - 3d: evaluated=853; missing=455; mean=-21.29%; positive=27.7%
+  - 7d: evaluated=666; missing=573; mean=-28.38%; positive=20.6%
+- control cohort: 1036 predictions
+  - 1d: evaluated=650; missing=365; mean=-9.90%; positive=31.5%
+  - 3d: evaluated=644; missing=334; mean=-8.49%; positive=27.8%
+  - 7d: evaluated=456; missing=445; mean=-13.80%; positive=22.6%
 - Agent B market-only support does not mean contract safety; unverified remains unverified.
-- Agent A watch_only / Agent B unconfirmed: 747
-- Agent A candidate / Agent B unconfirmed: 743
-- Agent A candidate / Agent B supported_market_only: 509
-- Agent A watch_only / Agent B supported_market_only: 164
+- Agent A watch_only / Agent B unconfirmed: 846
+- Agent A candidate / Agent B unconfirmed: 815
+- Agent A candidate / Agent B supported_market_only: 566
+- Agent A watch_only / Agent B supported_market_only: 190
 - Agent A candidate / Agent B rejected: 1
